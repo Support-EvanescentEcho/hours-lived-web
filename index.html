@@ -64,9 +64,9 @@
         <div class="hero">
             <h1 id="hero-title" translate="no">Hours Lived</h1>
             <div class="hero-download-buttons" style="margin-top: 1.5rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-                <a href="https://play.google.com/store/apps/details?id=dev.evanescentecho.hourslived" target="_blank" class="btn-action" id="downloadPlayStore" style="width: auto; min-width: 180px;">Download on Play Store</a>
-                <a href="https://github.com/Support-EvanescentEcho/hours-lived-web/releases/latest/download/HoursLived-Setup.exe" class="btn-action" id="downloadWindows" style="width: auto; min-width: 180px;">Download Windows (Alpha · .exe)</a>
-                <a href="https://github.com/Support-EvanescentEcho/hours-lived-web/releases/latest/download/HoursLived.deb" class="btn-action" id="downloadLinux" style="width: auto; min-width: 180px;">Download Linux (Alpha · .deb)</a>
+                <a href="https://play.google.com/store/apps/details?id=dev.evanescentecho.hourslived" target="_blank" class="btn-action" id="downloadPlayStore" style="width: auto; min-width: min(180px, 100%);">Download on Play Store</a>
+                <a href="https://github.com/Support-EvanescentEcho/hours-lived-web/releases/latest/download/HoursLived-Setup.exe" class="btn-action" id="downloadWindows" style="width: auto; min-width: min(180px, 100%);">Download Windows (Alpha · .exe)</a>
+                <a href="https://github.com/Support-EvanescentEcho/hours-lived-web/releases/latest/download/HoursLived.deb" class="btn-action" id="downloadLinux" style="width: auto; min-width: min(180px, 100%);">Download Linux (Alpha · .deb)</a>
             </div>
             <p class="download-note"><span id="downloadUnsignedNote">Windows and Linux installers are not signed, so Windows may show a security warning.</span> <a id="downloadUnsignedLink" href="https://support-evanescentecho.github.io/install.html">Why, and how to check the file →</a></p>
             <p class="download-note"><a id="downloadLinuxOther" href="https://github.com/Support-EvanescentEcho/hours-lived-web/releases/latest">Other Linux formats: AppImage (any distribution) and Flatpak →</a></p>
@@ -150,7 +150,7 @@
                 <p id="proposeIntro" style="margin-bottom: 1.5rem; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7;">
                     Anyone can propose a phrase. It's free and always will be: your words can become part of someone else's moment of introspection.
                 </p>
-                <a href="propose.html" class="btn-action" id="proposeBtn" style="width: auto; min-width: 240px; display: inline-flex;">Propose a phrase</a>
+                <a href="propose.html" class="btn-action" id="proposeBtn" style="width: auto; min-width: min(240px, 100%); display: inline-flex;">Propose a phrase</a>
             </div>
 
             <!-- Support Independent Development -->
@@ -161,7 +161,7 @@
                 <p id="support_desc" style="margin-bottom: 1.5rem; font-size: 0.95rem; color: var(--text-secondary);">
                     Hours Lived is part of Evanescent Echo, a small suite of free, private tools. If it keeps you company, you can support Evanescent Echo and all its tools on Ko-fi. It's entirely optional and unlocks nothing in the apps: it's simply a thank-you. Monthly supporters can, if they wish, vote on upcoming roadmap features.
                 </p>
-                <a href="https://ko-fi.com/evanescentecho" target="_blank" class="btn-action" id="kofi-btn" style="width: auto; min-width: 240px; display: inline-flex;">
+                <a href="https://ko-fi.com/evanescentecho" target="_blank" class="btn-action" id="kofi-btn" style="width: auto; min-width: min(240px, 100%); display: inline-flex;">
                     Buy me a coffee (Ko-fi)
                 </a>
                 <div class="divider-line"></div>
@@ -414,6 +414,7 @@
     <footer>
         <p id="footer-text">© 2026 Evanescent Echo. All rights reserved. Independently developed.</p>
         <p style="font-size: 0.85rem; margin-top: 0.4rem;"><a href="#privacy-policy" id="footerPrivacyLink" style="color: var(--primary); text-decoration: none;">Privacy Policy</a></p>
+        <p style="font-size: 0.85rem; margin-top: 0.4rem;"><a href="https://support-evanescentecho.github.io/accessibility.html" id="footerA11yLink" style="color: var(--primary); text-decoration: none;">Accessibility statement</a></p>
         <p id="footer-version" style="font-size: 0.8rem; margin-top: 0.6rem; color: var(--text-primary); font-family: 'Inter', sans-serif; font-weight: 500; opacity: 0.6; letter-spacing: 0.5px; text-transform: uppercase;">Android v0.4.6-alpha · Desktop v0.0.1-alpha</p>
     </footer>
 

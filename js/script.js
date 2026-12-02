@@ -134,6 +134,9 @@ async function applyLanguage(lang) {
     if (document.getElementById('footerPrivacyLink')) {
         document.getElementById('footerPrivacyLink').innerText = dict.footerPrivacyLink || "Privacy Policy";
     }
+    if (document.getElementById('footerA11yLink')) {
+        document.getElementById('footerA11yLink').innerText = dict.footerA11yLink || "Accessibility statement";
+    }
 
     // Legal & Disclaimer
     document.getElementById('disclaimer_title').innerText = dict.disclaimer_title || "";

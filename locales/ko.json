@@ -38,6 +38,7 @@
   "privControlTitle": "3. 데이터 제어 및 삭제 권한",
   "privControlDesc": "기기 설정에서 언제든지 마이크 권한을 취소할 수 있으며, 앱 내에서 해당 기록을 삭제하면 연계된 음성 파일도 영구적으로 완전 삭제됩니다.",
   "footerPrivacyLink": "개인정보 처리방침",
+  "footerA11yLink": "접근성 성명",
   "disclaimer_title": "지식재산권 면책 고지",
   "disclaimer_desc": "테마 이름, 일일 인용구 및 사운드트랙에 대한 언급은 각 원작에서 영감을 얻은 예술적 헌사입니다. 모든 지적 재산권은 해당 제작자, 작곡가 및 스튜디오에 있습니다. Hours Lived는 독립적인 무료 프로젝트입니다.",
   "support_title": "1인 개발 후원하기",

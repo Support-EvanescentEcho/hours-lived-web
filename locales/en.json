@@ -38,6 +38,7 @@
   "privControlTitle": "3. User Control & Data Deletion",
   "privControlDesc": "You retain complete control over your data: you can revoke microphone access at any time through system settings and permanently delete any voice recording by deleting the corresponding memory inside the app.",
   "footerPrivacyLink": "Privacy Policy",
+  "footerA11yLink": "Accessibility statement",
   "disclaimer_title": "Intellectual Property Disclaimer",
   "disclaimer_desc": "Theme names, daily quotes, and soundtrack references are artistic tributes inspired by their respective original works. All intellectual property rights belong to their corresponding creators, composers, and studios. Hours Lived is an independent and free-to-use project.",
   "support_title": "Support Independent Development",
