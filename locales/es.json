@@ -123,7 +123,7 @@
   "termsSec4Title": "4. Exclusión de Responsabilidad",
   "termsSec4Body": "La aplicación se distribuye de manera \"tal cual está\", sin promesas implícitas ni garantías explícitas de funcionamiento ininterrumpido o libre de defectos imprevistos.",
   "footerText": "© 2026 Evanescent Echo. Todos los derechos reservados. Desarrollado de forma independiente.",
-  "footerVersion": "Android v0.4.6-alpha · Escritorio v0.0.1-alpha",
+  "footerVersion": "Android v0.5.0-alpha · Escritorio v0.1.0-alpha",
   "footprintTitle": "Deja tu Huella en Hours Lived",
   "footprintCategoriesTitle": "Categorías disponibles para tu mensaje",
   "footprintCategoriesIntro": "Elige a qué parte del proyecto quieres destinar tu frase:",
@@ -182,5 +182,9 @@
   "formErrAuthor": "En una cita directa, indica quién la dijo.",
   "formErrWork": "Indica la obra de la que viene la frase o en la que se inspira.",
   "formErrConsent": "Acepta que la frase pueda publicarse.",
-  "formAnonymous": "Anónimo"
+  "formAnonymous": "Anónimo",
+  "formPreviewLabel": "Así se verá en la app",
+  "attrInspiredOn": "inspirado en",
+  "attrWrittenBy": "aporte de",
+  "attrEchoedBy": "un eco de %1$s"
 }

@@ -1259,6 +1259,45 @@ code {
     color: var(--text-secondary);
 }
 
+.propose-preview {
+    padding: 1.25rem 1.5rem;
+    border: 1px dashed var(--border);
+    border-radius: 4px;
+    background: var(--surface);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.propose-preview-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+}
+
+.propose-preview-quote {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--primary);
+    margin: 0;
+    word-break: break-word;
+}
+
+.propose-preview-quote.is-empty {
+    color: var(--text-secondary);
+}
+
+.propose-preview-attr {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin: 0;
+    min-height: 1.2em;
+}
+
 .propose-consent {
     display: flex;
     align-items: flex-start;

@@ -74,6 +74,7 @@ async function applyLanguage(lang) {
         if (value) el.setAttribute('placeholder', value.replace(/^"|"$/g, ''));
     });
     updateRequiredMarks();
+    updatePreview();
 }
 
 function pickInitialLanguage() {
@@ -100,6 +101,64 @@ function updateRequiredMarks() {
     $('f-author').required = type === 'direct';
     $('f-work').required = type === 'direct' || type === 'inspired';
     $('f-work-field').classList.toggle('propose-muted', type === 'original');
+}
+
+function formatEchoedBy(format, author) {
+    if (format.includes('%1$s')) return format.replace('%1$s', author);
+    if (format.includes('%s')) return format.replace('%s', author);
+    return `${format} ${author}`;
+}
+
+function formatPreviewAttribution() {
+    const type = $('f-type').value;
+    const author = $('f-author').value.trim();
+    const work = $('f-work').value.trim();
+    const isEvanescent = author.toLowerCase() === 'evanescent echo';
+    const inspiredOn = t('attrInspiredOn', 'inspired by');
+    const writtenBy = t('attrWrittenBy', 'shared by');
+    const echoedBy = t('attrEchoedBy', 'echoed by %1$s');
+    const anonymous = t('formAnonymous', 'Anonymous');
+
+    let text = '';
+    if (type === 'direct') {
+        text = [author, work].filter(Boolean).join(', ');
+    } else if (type === 'inspired') {
+        if (work && author) {
+            text = isEvanescent
+                ? `${inspiredOn} ${work} • ${author}`
+                : `${inspiredOn} ${work} • ${formatEchoedBy(echoedBy, author)}`;
+        } else if (work) {
+            text = `${inspiredOn} ${work}`;
+        } else if (author) {
+            text = author;
+        }
+    } else {
+        if (isEvanescent) {
+            text = author;
+        } else if (author) {
+            text = `${writtenBy} ${author}`;
+        } else {
+            text = anonymous;
+        }
+    }
+    return text ? `— ${text}` : '';
+}
+
+function updatePreview() {
+    const quoteEl = $('f-preview-quote');
+    const attrEl = $('f-preview-attr');
+    if (!quoteEl || !attrEl) return;
+
+    const raw = $('f-phrase').value.trim();
+    if (raw) {
+        quoteEl.innerText = `“${raw}”`;
+        quoteEl.classList.remove('is-empty');
+    } else {
+        const placeholder = t('footprintTplValPhrase', 'Write your quote here').replace(/^"|"$/g, '');
+        quoteEl.innerText = `“${placeholder}”`;
+        quoteEl.classList.add('is-empty');
+    }
+    attrEl.innerText = formatPreviewAttribution();
 }
 
 function validate() {
@@ -154,10 +213,16 @@ function withValidProposal(action) {
 }
 
 function initForm() {
-    $('f-type').addEventListener('change', updateRequiredMarks);
+    $('f-type').addEventListener('change', () => {
+        updateRequiredMarks();
+        updatePreview();
+    });
     $('f-phrase').addEventListener('input', () => {
         $('f-count').innerText = String($('f-phrase').value.length);
+        updatePreview();
     });
+    $('f-author').addEventListener('input', updatePreview);
+    $('f-work').addEventListener('input', updatePreview);
 
     $('f-email').addEventListener('click', () => withValidProposal(p => {
         window.location.href = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(p.subject)}&body=${encodeURIComponent(p.body)}`;
@@ -181,6 +246,7 @@ function initForm() {
     }));
 
     updateRequiredMarks();
+    updatePreview();
 }
 
 document.addEventListener('DOMContentLoaded', () => {

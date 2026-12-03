@@ -123,7 +123,7 @@
   "termsSec4Title": "4. 免责声明",
   "termsSec4Body": "本应用按「现状」(as is) 提供，不附带任何明示或暗示的无故障运行保证。",
   "footerText": "© 2026 Evanescent Echo. 保留所有权利. 独立开发项目.",
-  "footerVersion": "Android v0.4.6-alpha · 桌面版 v0.0.1-alpha",
+  "footerVersion": "Android v0.5.0-alpha · 桌面版 v0.1.0-alpha",
   "footprintTitle": "在 Hours Lived 中留下你的印记",
   "footprintCategoriesTitle": "可用的消息类别",
   "footprintCategoriesIntro": "选择你希望你的句子出现在应用的哪个部分：",
@@ -182,5 +182,9 @@
   "formErrAuthor": "如果是直接引用，请注明是谁说的。",
   "formErrWork": "请注明句子出自或受其启发的作品。",
   "formErrConsent": "请同意该句子可以被发布。",
-  "formAnonymous": "匿名"
+  "formAnonymous": "匿名",
+  "formPreviewLabel": "在应用中的显示效果",
+  "attrInspiredOn": "灵感源自",
+  "attrWrittenBy": "分享自",
+  "attrEchoedBy": "与 %1$s 共鸣"
 }

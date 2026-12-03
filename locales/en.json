@@ -123,7 +123,7 @@
   "termsSec4Title": "4. Disclaimer of Warranties",
   "termsSec4Body": "The application is provided \"as is\", without warranties or guarantees of any kind, express or implied, including the absence of minor bugs.",
   "footerText": "© 2026 Evanescent Echo. All rights reserved. Independently developed.",
-  "footerVersion": "Android v0.4.6-alpha · Desktop v0.0.1-alpha",
+  "footerVersion": "Android v0.5.0-alpha · Desktop v0.1.0-alpha",
   "footprintTitle": "Leave Your Mark in Hours Lived",
   "footprintCategoriesTitle": "Available categories for your message",
   "footprintCategoriesIntro": "Choose which part of the app you'd like your phrase to appear in:",
@@ -182,5 +182,9 @@
   "formErrAuthor": "For a direct quote, say who said it.",
   "formErrWork": "Name the work the phrase comes from or was inspired by.",
   "formErrConsent": "Please accept that the phrase may be published.",
-  "formAnonymous": "Anonymous"
+  "formAnonymous": "Anonymous",
+  "formPreviewLabel": "How it will appear in the app",
+  "attrInspiredOn": "inspired by",
+  "attrWrittenBy": "shared by",
+  "attrEchoedBy": "echoed by %1$s"
 }

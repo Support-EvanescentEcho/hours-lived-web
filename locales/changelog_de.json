@@ -4,6 +4,19 @@
     "beta": [],
     "alpha": [
       {
+        "version": "v0.5.0",
+        "date": "3. Dezember 2026",
+        "title": "Neu aufgebaute Sicherheit, lokale Synchronisierung, PDF-Buch, Widgets und Barrierefreiheit",
+        "changes": [
+          "Neu aufgebauter Sicherheitskern, Datenbank v20, gestreamte verschlüsselte Backups (kompatibel mit Desktop), Sprachnotizen in Ogg Opus und ein Archivierungs-Export (.zip, in jedem Browser ohne App lesbar).",
+          "Lokale WLAN-Synchronisierung mit vertrauenswürdigen Geräten: einmal koppeln, danach ohne erneute PIN synchronisieren.",
+          "Überarbeitete Erinnerungskarten, Statistiken und Konstellationen, flüssigerer Tagebuch-Editor, neue Erinnerungen und „Ich brauche jetzt Unterstützung“ direkt auf dem Sperrbildschirm.",
+          "Barrierefreiheit in der gesamten App: Bewegung reduzieren, Transparenz reduzieren, hoher Kontrast und saubere Darstellung bei großer Schrift.",
+          "Neu aufgebauter PDF-Buchexport mit voller Unterstützung für Chinesisch, Japanisch und Koreanisch sowie neue Widgets für Lebenszähler und Schnellaktionen.",
+          "Neue persönliche Reflexionen, einheitliche Quellenangaben für kostenlose Community-Beiträge (auch anonym), sanfte Welle für Unsichtbare Tinte und alle 10 Sprachen stets im Google-Play-Paket enthalten."
+        ]
+      },
+      {
         "version": "v0.4.6",
         "date": "7. Oktober 2026",
         "title": "Editor, Statistiken und Zuflucht verfeinert",
@@ -98,6 +111,20 @@
     "release": [],
     "beta": [],
     "alpha": [
+      {
+        "version": "v0.1.0",
+        "date": "3. Dezember 2026",
+        "title": "Schneller, ausgereifter und jetzt auch unter KDE",
+        "changes": [
+          "Startet fast sofort (von etwa 4 Sekunden auf unter eine halbe) und bleibt auch mit 100.000 Erinnerungen flüssig.",
+          "Neu gestaltete Einstellungen mit Suche. Ein Sprachwechsel gilt sofort überall, auch in der Suche.",
+          "PDF-Buch neu gebaut: Das Titelblatt zählt die Kapitel richtig, und Chinesisch, Japanisch und Koreanisch erscheinen jetzt auch unter Linux korrekt.",
+          "Erinnerungen behalten in jedem Tab ihre eigene Sortierung und Filter, und Fotos werden aufrecht und als WebP gespeichert, wie auf dem Handy.",
+          "Viele Korrekturen aus dem vollständigen Test dieser Version: Erinnerungen bearbeiten, Zeitkapseln, Stimmungsabfrage, Tastenkürzel und Hilfe.",
+          "Getestet unter Windows 11 und unter Linux mit GNOME und KDE Plasma.",
+          "Neue persönliche Reflexionen und einheitliche Quellenangaben für kostenlose Community-Beiträge (auch anonym)."
+        ]
+      },
       {
         "version": "v0.0.1",
         "date": "27. November 2026",

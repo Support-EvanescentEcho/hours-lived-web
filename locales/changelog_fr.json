@@ -4,6 +4,19 @@
     "beta": [],
     "alpha": [
       {
+        "version": "v0.5.0",
+        "date": "3 décembre 2026",
+        "title": "Sécurité reconstruite, synchro locale, livre PDF, widgets et accessibilité",
+        "changes": [
+          "Cœur de sécurité reconstruit, base de données v20, sauvegardes chiffrées en flux compatibles avec l'ordinateur, notes vocales en Ogg Opus et archive de préservation (.zip lisible dans n'importe quel navigateur sans l'app).",
+          "Synchronisation Wi‑Fi locale avec appareils de confiance : associez téléphone et ordinateur une seule fois, puis synchronisez sans ressaisir de code.",
+          "Cartes de souvenirs, statistiques et constellations repensées, éditeur plus fluide, rappels retravaillés et accès à « J'ai besoin d'aide maintenant » dès l'écran de verrouillage.",
+          "Accessibilité dans toute l'app : Réduire les animations, Réduire la transparence, contraste élevé et affichage soigné des grands textes.",
+          "Export en livre PDF reconstruit avec prise en charge complète du chinois, du japonais et du coréen, plus de nouveaux widgets Compteur de vie et Actions rapides.",
+          "Nouvelles réflexions personnelles, attribution unifiée pour les contributions gratuites de la communauté (y compris anonymes), onde douce pour l'Encre invisible et les 10 langues toujours incluses sur Google Play."
+        ]
+      },
+      {
         "version": "v0.4.6",
         "date": "7 octobre 2026",
         "title": "Éditeur, statistiques et Refuge peaufinés",
@@ -98,6 +111,20 @@
     "release": [],
     "beta": [],
     "alpha": [
+      {
+        "version": "v0.1.0",
+        "date": "3 décembre 2026",
+        "title": "Plus rapide, plus soignée et aussi sous KDE",
+        "changes": [
+          "S'ouvre presque instantanément (d'environ 4 secondes à moins d'une demi-seconde) et reste fluide avec 100 000 souvenirs.",
+          "Paramètres repensés, avec recherche. Changer de langue met tout à jour aussitôt, recherche comprise.",
+          "Livre PDF refait : la couverture compte bien les chapitres, et le chinois, le japonais et le coréen s'affichent correctement aussi sous Linux.",
+          "Les souvenirs gardent leur propre tri et leurs filtres dans chaque onglet, et les photos sont enregistrées droites et en WebP, comme sur le téléphone.",
+          "De nombreuses corrections trouvées en testant cette version de bout en bout : modification des souvenirs, capsules temporelles, suivi d'humeur, raccourcis clavier et aide.",
+          "Testée sous Windows 11 et sous Linux avec GNOME et KDE Plasma.",
+          "Nouvelles réflexions personnelles et attribution unifiée pour les contributions gratuites de la communauté (y compris anonymes)."
+        ]
+      },
       {
         "version": "v0.0.1",
         "date": "27 novembre 2026",

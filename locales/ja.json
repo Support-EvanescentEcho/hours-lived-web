@@ -123,7 +123,7 @@
   "termsSec4Title": "4. 免責事項",
   "termsSec4Body": "本アプリは「現状有姿」で提供され、不具合のないことなどを保証するものではありません。",
   "footerText": "© 2026 Evanescent Echo. All rights reserved. 独立開発プロジェクト。",
-  "footerVersion": "Android v0.4.6-alpha · デスクトップ v0.0.1-alpha",
+  "footerVersion": "Android v0.5.0-alpha · デスクトップ v0.1.0-alpha",
   "footprintTitle": "Hours Lived にあなたの足跡を",
   "footprintCategoriesTitle": "メッセージの送り先カテゴリ",
   "footprintCategoriesIntro": "あなたの言葉をアプリのどこに載せたいか選んでください：",
@@ -182,5 +182,9 @@
   "formErrAuthor": "直接引用の場合は、誰の言葉かを書いてください。",
   "formErrWork": "言葉の出典、またはインスピレーション元の作品名を書いてください。",
   "formErrConsent": "言葉の掲載に同意してください。",
-  "formAnonymous": "匿名"
+  "formAnonymous": "匿名",
+  "formPreviewLabel": "アプリでの表示イメージ",
+  "attrInspiredOn": "インスピレーションの源：",
+  "attrWrittenBy": "寄稿：",
+  "attrEchoedBy": "%1$s によって響く(Hibiku)"
 }

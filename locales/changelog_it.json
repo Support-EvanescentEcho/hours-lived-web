@@ -4,6 +4,19 @@
     "beta": [],
     "alpha": [
       {
+        "version": "v0.5.0",
+        "date": "3 dicembre 2026",
+        "title": "Sicurezza ricostruita, sincronizzazione locale, libro PDF, widget e accessibilità",
+        "changes": [
+          "Nucleo di sicurezza ricostruito, database v20, backup cifrati in streaming compatibili con la versione Desktop, note vocali in Ogg Opus e archivio di conservazione (.zip leggibile in qualsiasi browser senza l'app).",
+          "Sincronizzazione Wi‑Fi locale con dispositivi attendibili: associa telefono e computer una sola volta e sincronizza senza reinserire il PIN.",
+          "Schede dei ricordi, statistiche e costellazioni rinnovate, editor più fluido, promemoria rivisti e accesso a «Ho bisogno di supporto ora» direttamente dalla schermata di blocco.",
+          "Accessibilità in tutta l'app: Riduci movimento, Riduci trasparenza, alto contrasto e migliore impaginazione con testo grande.",
+          "Esportazione in libro PDF rifatta con supporto completo per cinese, giapponese e coreano, più i nuovi widget Contatore di vita e Azioni rapide.",
+          "Nuove riflessioni personali, attribuzione unificata per i contributi gratuiti della community (anche anonimi), onda morbida per l'Inchiostro invisibile e tutte le 10 lingue sempre incluse su Google Play."
+        ]
+      },
+      {
         "version": "v0.4.6",
         "date": "7 ottobre 2026",
         "title": "Editor, statistiche e Rifugio rifiniti",
@@ -98,6 +111,20 @@
     "release": [],
     "beta": [],
     "alpha": [
+      {
+        "version": "v0.1.0",
+        "date": "3 dicembre 2026",
+        "title": "Più veloce, più curata e anche su KDE",
+        "changes": [
+          "Si apre quasi all'istante (da circa 4 secondi a meno di mezzo) e resta fluida anche con 100.000 ricordi.",
+          "Impostazioni ridisegnate, con ricerca. Cambiando lingua tutto si aggiorna subito, ricerca compresa.",
+          "Libro PDF rifatto: la copertina conta bene i capitoli e cinese, giapponese e coreano escono bene anche su Linux.",
+          "I ricordi hanno ordinamento e filtri propri in ogni scheda, e le foto vengono salvate dritte e in WebP, come sul telefono.",
+          "Molte correzioni trovate provando questa versione da cima a fondo: modifica dei ricordi, capsule del tempo, registro dell'umore, scorciatoie da tastiera e aiuto.",
+          "Provata su Windows 11 e su Linux con GNOME e con KDE Plasma.",
+          "Nuove riflessioni personali e attribuzione unificata per i contributi gratuiti della community (anche anonimi)."
+        ]
+      },
       {
         "version": "v0.0.1",
         "date": "27 novembre 2026",

@@ -4,6 +4,19 @@
     "beta": [],
     "alpha": [
       {
+        "version": "v0.5.0",
+        "date": "3 de dezembro de 2026",
+        "title": "Segurança reconstruída, sincronização local, livro PDF, widgets e acessibilidade",
+        "changes": [
+          "Núcleo de segurança reconstruído, banco de dados v20, backups criptografados em streaming compatíveis com o Desktop, notas de voz em Ogg Opus e arquivo de preservação (.zip legível em qualquer navegador sem o app).",
+          "Sincronização por Wi‑Fi local com dispositivos confiáveis: pareie celular e computador uma única vez e sincronize sem digitar PIN novamente.",
+          "Cartões de memórias, estatísticas e constelações renovados, editor mais fluido, lembretes refeitos e acesso a «Preciso de apoio agora» direto da tela de bloqueio.",
+          "Acessibilidade em todo o app: Reduzir movimento, Reduzir transparência, alto contraste e melhor ajuste para texto grande.",
+          "Exportação em livro PDF refeita com suporte completo a chinês, japonês e coreano, além de novos widgets de Contador de Vida e Ações Rápidas.",
+          "Novas reflexões pessoais, atribuição unificada para contribuições gratuitas da comunidade (inclusive anônimas), onda suave na Tinta Invisível e os 10 idiomas sempre incluídos no Google Play."
+        ]
+      },
+      {
         "version": "v0.4.6",
         "date": "7 de outubro de 2026",
         "title": "Editor, estatísticas e Refúgio afinados",
@@ -98,6 +111,20 @@
     "release": [],
     "beta": [],
     "alpha": [
+      {
+        "version": "v0.1.0",
+        "date": "3 de dezembro de 2026",
+        "title": "Mais rápida, mais polida e também no KDE",
+        "changes": [
+          "Abre quase de imediato (de cerca de 4 segundos para menos de meio) e continua fluida com diários de 100.000 memórias.",
+          "Configurações redesenhadas, com pesquisa. Ao mudar de idioma, tudo muda na hora, pesquisa incluída.",
+          "Livro PDF refeito: a capa conta bem os capítulos e o chinês, o japonês e o coreano saem bem também no Linux.",
+          "As memórias têm ordem e filtros próprios em cada separador, e as fotos são guardadas direitas e em WebP, como no telemóvel.",
+          "Muitas correções encontradas ao testar esta versão de ponta a ponta: editar memórias, cápsulas do tempo, registo de humor, atalhos de teclado e ajuda.",
+          "Testada no Windows 11 e no Linux com GNOME e com KDE Plasma.",
+          "Novas reflexões pessoais e atribuição unificada para contribuições gratuitas da comunidade (inclusive anônimas)."
+        ]
+      },
       {
         "version": "v0.0.1",
         "date": "27 de novembro de 2026",

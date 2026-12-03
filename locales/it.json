@@ -123,7 +123,7 @@
   "termsSec4Title": "4. Esclusione di garanzia",
   "termsSec4Body": "L'applicazione è fornita \"così com'è\" (as is).",
   "footerText": "© 2026 Evanescent Echo. Tutti i diritti riservati. Sviluppato in modo indipendente.",
-  "footerVersion": "Android v0.4.6-alpha · Computer v0.0.1-alpha",
+  "footerVersion": "Android v0.5.0-alpha · Computer v0.1.0-alpha",
   "footprintTitle": "Lascia il tuo Segno in Hours Lived",
   "footprintCategoriesTitle": "Categorie disponibili per il tuo messaggio",
   "footprintCategoriesIntro": "Scegli in quale parte dell'app vuoi che appaia la tua frase:",
@@ -182,5 +182,9 @@
   "formErrAuthor": "Per una citazione diretta, indica chi l'ha detta.",
   "formErrWork": "Indica l'opera da cui proviene la frase o che l'ha ispirata.",
   "formErrConsent": "Accetta che la frase possa essere pubblicata.",
-  "formAnonymous": "Anonimo"
+  "formAnonymous": "Anonimo",
+  "formPreviewLabel": "Come apparirà nell'app",
+  "attrInspiredOn": "ispirato da",
+  "attrWrittenBy": "condiviso da",
+  "attrEchoedBy": "risuonato da %1$s"
 }

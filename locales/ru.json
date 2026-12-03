@@ -123,7 +123,7 @@
   "termsSec4Title": "4. Отсутствие гарантий",
   "termsSec4Body": "Программа предоставляется на условиях \"как есть\" (as is).",
   "footerText": "© 2026 Evanescent Echo. Все права защищены. Независимая разработка.",
-  "footerVersion": "Android v0.4.6-alpha · Компьютер v0.0.1-alpha",
+  "footerVersion": "Android v0.5.0-alpha · Компьютер v0.1.0-alpha",
   "footprintTitle": "Оставь свой след в Hours Lived",
   "footprintCategoriesTitle": "Доступные категории для твоего сообщения",
   "footprintCategoriesIntro": "Выберите, в какой части приложения должна появиться ваша фраза:",
@@ -182,5 +182,9 @@
   "formErrAuthor": "Для прямой цитаты укажите, кто её сказал.",
   "formErrWork": "Укажите произведение, из которого взята фраза или которым она вдохновлена.",
   "formErrConsent": "Подтвердите согласие на публикацию фразы.",
-  "formAnonymous": "Аноним"
+  "formAnonymous": "Аноним",
+  "formPreviewLabel": "Как это будет выглядеть в приложении",
+  "attrInspiredOn": "вдохновлено",
+  "attrWrittenBy": "автор:",
+  "attrEchoedBy": "отголосок %1$s"
 }

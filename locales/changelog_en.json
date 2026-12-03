@@ -4,6 +4,19 @@
     "beta": [],
     "alpha": [
       {
+        "version": "v0.5.0",
+        "date": "December 3, 2026",
+        "title": "Rebuilt security, local sync, PDF book, widgets and accessibility",
+        "changes": [
+          "Rebuilt security core, database v20, streaming encrypted backups compatible with Desktop, Ogg Opus voice notes and a preservation archive (.zip readable in any browser without the app).",
+          "Local Wi‑Fi sync with trusted devices: pair your phone and computer once, then sync without entering a PIN again.",
+          "Reworked memory cards, stats, constellations, smoother diary editor, redesigned reminders and \"I need support now\" reachable right from the lock screen.",
+          "Accessibility across the app: Reduce motion, Reduce transparency, high contrast, better large-text wrapping and system-controlled switches.",
+          "Rebuilt PDF book export with full Chinese, Japanese and Korean support, plus new Life Counter and Quick Actions home widgets.",
+          "New personal reflections, unified attribution for free community phrase contributions (including anonymous), gentle Invisible Ink wave and all 10 languages always bundled in Google Play."
+        ]
+      },
+      {
         "version": "v0.4.6",
         "date": "October 7, 2026",
         "title": "Editor, statistics and Refuge polish",
@@ -98,6 +111,20 @@
     "release": [],
     "beta": [],
     "alpha": [
+      {
+        "version": "v0.1.0",
+        "date": "December 3, 2026",
+        "title": "Faster, more polished and on KDE too",
+        "changes": [
+          "Opens almost instantly (from about 4 seconds to under half a second) and stays smooth with diaries of 100,000 memories.",
+          "Redesigned settings with search. Changing the language updates everything right away, search included.",
+          "Rebuilt PDF book: the cover counts chapters correctly, and Chinese, Japanese and Korean now print properly on Linux too.",
+          "Memories keep their own sort order and filters in each tab, and photos are saved upright and as WebP, like on the phone.",
+          "Many fixes found while testing this version end to end: editing memories, time capsules, the mood check-in, keyboard shortcuts and Help.",
+          "Tested on Windows 11 and on Linux with GNOME and with KDE Plasma.",
+          "New personal reflections and unified attribution for free community phrase contributions (including anonymous)."
+        ]
+      },
       {
         "version": "v0.0.1",
         "date": "November 27, 2026",

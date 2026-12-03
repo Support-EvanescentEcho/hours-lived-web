@@ -4,6 +4,19 @@
     "beta": [],
     "alpha": [
       {
+        "version": "v0.5.0",
+        "date": "3 de diciembre de 2026",
+        "title": "Seguridad rehecha, sincronización local, libro PDF, widgets y accesibilidad",
+        "changes": [
+          "Núcleo de seguridad reconstruido, base de datos v20, copias cifradas en streaming compatibles con Escritorio, notas de voz en Ogg Opus y archivo de preservación (.zip legible en cualquier navegador sin la app).",
+          "Sincronización por Wi‑Fi local con dispositivos de confianza: empareja móvil y ordenador una sola vez y sincroniza sin volver a pedir PIN.",
+          "Tarjetas de recuerdos, estadísticas y constelaciones renovadas, editor del diario más fluido, recordatorios rehechos y acceso a «Necesito apoyo ahora» desde la pantalla de bloqueo.",
+          "Accesibilidad en toda la app: Reducir movimiento, Reducir transparencia, alto contraste y textos grandes sin cortes.",
+          "Exportación a libro PDF rehecha con soporte completo para chino, japonés y coreano, y nuevos widgets de Contador de Vida y Acciones Rápidas.",
+          "Nuevas reflexiones personales, atribución unificada para aportes gratuitos de la comunidad (incluyendo anónimos), tinta invisible con onda suave y los 10 idiomas siempre incluidos en Google Play."
+        ]
+      },
+      {
         "version": "v0.4.6",
         "date": "7 de octubre de 2026",
         "title": "Editor, estadísticas y Refugio pulidos",
@@ -98,6 +111,20 @@
     "release": [],
     "beta": [],
     "alpha": [
+      {
+        "version": "v0.1.0",
+        "date": "3 de diciembre de 2026",
+        "title": "Más rápida, más pulida y también en KDE",
+        "changes": [
+          "Se abre casi al instante (de unos 4 segundos a menos de medio) y sigue fluida con diarios de 100.000 recuerdos.",
+          "Ajustes rediseñados, con buscador. Al cambiar de idioma todo cambia en el momento, el buscador incluido.",
+          "Libro PDF rehecho: la portada cuenta bien los capítulos y el chino, el japonés y el coreano salen bien también en Linux.",
+          "Recuerdos con su propio orden y filtros en cada pestaña, y fotos guardadas derechas y en WebP, como en el móvil.",
+          "Muchos arreglos encontrados al probar esta versión de punta a punta: editar recuerdos, cápsulas del tiempo, registro de ánimo, atajos de teclado y la ayuda.",
+          "Probada en Windows 11 y en Linux con GNOME y con KDE Plasma.",
+          "Nuevas reflexiones personales y atribución unificada para aportes gratuitos de la comunidad (incluyendo anónimos)."
+        ]
+      },
       {
         "version": "v0.0.1",
         "date": "27 de noviembre de 2026",
